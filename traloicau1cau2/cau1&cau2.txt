@@ -1,0 +1,15 @@
+Câu 1: Mong muốn và định hướng sau khi học xong môn
+Sau khi học xong môn Lập trình Di động, tôi mong muốn:
+•	Hiểu rõ cách tạo giao diện và xử lý chức năng trong app mobile.
+•	Làm được những ứng dụng đơn giản như đặt bàn nhà hàng, quét QR menu.
+•	Tự tin hơn khi làm đồ án hoặc project cá nhân.
+•	Định hướng sau môn học là tiếp tục học Flutter/Android để sau này có thể làm Mobile Developer hoặc Full-stack Developer có kỹ năng mobile.
+
+Câu 2: Trong 10 năm tới lập trình di động có phát triển không? Vì sao?
+Theo tôi, trong 10 năm tới lập trình di động vẫn tiếp tục phát triển mạnh, vì:
+•	Điện thoại là thiết bị mà ai cũng dùng mỗi ngày → nhu cầu ứng dụng rất lớn.
+•	Doanh nghiệp, nhà hàng, cửa hàng… đều cần app để phục vụ khách tốt hơn.
+•	Công nghệ mới như AI, IoT, thanh toán điện tử… đều được tích hợp vào mobile.
+•	Các framework như Flutter giúp làm app nhanh hơn, nên công ty tuyển nhiều hơn.
+
+
